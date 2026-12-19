@@ -11,4 +11,5 @@
     });
   }, { threshold: 0.12 });
   els.forEach(function (e) { io.observe(e); });
+  setTimeout(function () { els.forEach(function (e) { e.classList.add('visible'); }); }, 2500);
 })();
