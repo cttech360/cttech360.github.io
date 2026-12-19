@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.cttech360.sitestats</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/Users/ctomlinson/CodingProjects/GitHub/cttech360.github.io/scripts/update_stats.py</string>
+  </array>
+  <!-- Mondays 09:00; if the Mac was asleep, launchd runs it when it wakes -->
+  <key>StartCalendarInterval</key>
+  <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/sitestats.log</string>
+  <key>StandardErrorPath</key><string>/tmp/sitestats.log</string>
+</dict>
+</plist>
