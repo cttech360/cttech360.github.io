@@ -7,7 +7,7 @@ Usage: update_stats.py [path-to-source-repo]
 import collections, datetime as dt, json, pathlib, subprocess, sys
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
-SRC = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "~/CodingProjects/Volley-Stream").expanduser()
+SRC = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else SITE.parent / "SportsRecorder").expanduser()
 WEEKS = 26
 LANGS = {"ts": "TypeScript", "tsx": "TypeScript", "js": "JavaScript", "swift": "Swift", "kt": "Kotlin"}
 
