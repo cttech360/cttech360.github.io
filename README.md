@@ -11,7 +11,7 @@ Personal site, plain HTML and CSS (no build step).
 ## Edit
 - Replace "cttech360" with your name where you want it.
 - Add a public contact link in the Contact section.
-- Update the SportsCam project link when the app site's repo name and the app name are final.
+- Update the Sports Cam (working title) project link when the app site's repo name and the app name are final.
 
 ## Custom domain (caseytomlinson.com)
 The `CNAME` file tells GitHub Pages to serve this site at `caseytomlinson.com`. DNS records (at your DNS host):
