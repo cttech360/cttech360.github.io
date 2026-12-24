@@ -6,7 +6,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/usr/bin/python3</string>
-    <string>/Users/ctomlinson/CodingProjects/CTTech360 - Github/cttech360.github.io/scripts/update_stats.py</string>
+    <string>/Users/ctomlinson/CodingProjects/CTTech360-Github/cttech360.github.io/scripts/update_stats.py</string>
   </array>
   <!-- Mondays 09:00; if the Mac was asleep, launchd runs it when it wakes -->
   <key>StartCalendarInterval</key>
