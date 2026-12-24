@@ -14,8 +14,9 @@ body{
 a{color:var(--accent)}
 .wrap{width:min(calc(100% - 32px),var(--max));margin:0 auto}
 nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.me{color:var(--text);text-decoration:none;font-family:var(--sans);font-size:20px;font-weight:800}
+.me{display:inline-flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-family:var(--sans);font-size:20px;font-weight:800;line-height:1.15}
 .me b{color:var(--accent)}
+.me img{display:block;flex:none}
 nav .links a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:15px}
 nav .links a:hover{color:var(--accent)}
 .hero{padding:76px 0 46px}
